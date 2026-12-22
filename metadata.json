@@ -1,0 +1,6 @@
+{
+  "name": "Meridian — Student Assessment Management Portal",
+  "description": "A structured frontend foundation for managing student assessments, submissions, grading workflows, and academic analytics across admin and student portals.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

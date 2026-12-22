@@ -1,0 +1,58 @@
+import type { Course } from '@/src/types';
+
+export const MOCK_COURSES: Course[] = [
+  {
+    id: 'crs-cs301',
+    code: 'CS-301',
+    name: 'Algorithms & Complexity',
+    instructor: 'Prof. Martin Alvarez',
+    term: 'Fall 2026',
+    enrolledCount: 68,
+    averageScore: 84.6,
+  },
+  {
+    id: 'crs-cs340',
+    code: 'CS-340',
+    name: 'Distributed Systems',
+    instructor: 'Dr. Priya Nair',
+    term: 'Fall 2026',
+    enrolledCount: 54,
+    averageScore: 81.2,
+  },
+  {
+    id: 'crs-stat210',
+    code: 'STAT-210',
+    name: 'Applied Probability & Inference',
+    instructor: 'Dr. Thomas Reid',
+    term: 'Fall 2026',
+    enrolledCount: 82,
+    averageScore: 79.4,
+  },
+  {
+    id: 'crs-des204',
+    code: 'DES-204',
+    name: 'Human-Centered Design Systems',
+    instructor: 'Prof. Claire Beaumont',
+    term: 'Fall 2026',
+    enrolledCount: 46,
+    averageScore: 88.9,
+  },
+  {
+    id: 'crs-econ115',
+    code: 'ECON-115',
+    name: 'Quantitative Macroeconomics',
+    instructor: 'Dr. Kenneth Brooks',
+    term: 'Fall 2026',
+    enrolledCount: 74,
+    averageScore: 76.8,
+  },
+  {
+    id: 'crs-bio220',
+    code: 'BIO-220',
+    name: 'Molecular Genetics Lab',
+    instructor: 'Dr. Elena Voronina',
+    term: 'Fall 2026',
+    enrolledCount: 40,
+    averageScore: 86.1,
+  },
+];
